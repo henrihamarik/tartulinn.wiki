@@ -1,1 +1,0 @@
-@henrihamarik 2022
