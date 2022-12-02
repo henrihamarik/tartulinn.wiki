@@ -1,5 +1,5 @@
 # Tere Tartu linna tutvustavale kodulehele!
-[Sisukord](https://github.com/henrihamarik/tartulinn/wiki/Sisukord)
+[Sisukord](https://github.com/henrihamarik/tartulinn/wiki/0.-Sisukord)
 
 Henri veebilehel saab näha:
 ## Tartu linna kohta infot
