@@ -1,6 +1,6 @@
 # Tere tulemast Tartu linna lehe wikisse!
 [Avaleht](https://github.com/henrihamarik/tartulinn/wiki/Avaleht(Henri)) <br>
-[Söögikohad](...)<br>
+[Söögikohad](https://github.com/henrihamarik/tartulinn/wiki/S%C3%B6%C3%B6gikohad)<br>
 [Vaatamisväärsused](...)<br>
 ## Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Selle lehe eesmärk on tutvustada uutele Tartu kodanikele Tartut.
