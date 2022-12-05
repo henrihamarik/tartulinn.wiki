@@ -9,4 +9,4 @@ Vaatamisväärsusi kategooriad:
 * Mounumentid
 * Kirikud
 
-Iga kategooria parimad esindjad on veebilehel mainitud, ja seetõttu (minu arvates) väärivad külastamist mitte ainult turistidele, aga ka tartlastele.
+Iga kategooria parimad esindjad on veebilehel mainitud, ja seetõttu (minu arvates) väärivad külastamist mitte ainult turistidele, aga ka tartlastele, isegi kes elavad Tartus kogu elu.
